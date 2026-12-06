@@ -1,7 +1,7 @@
 {
-  "name": "FASTSIGNS Case Study Portfolio",
-  "short_name": "FASTSIGNS",
-  "description": "FASTSIGNS Case Study Portfolio",
+  "name": "FastSigns Case Study Portfolio",
+  "short_name": "FastSigns",
+  "description": "One taxonomy built around customer needs: IA and UX for a full FastSigns site rebuild spanning signage, wraps, displays and services across 700+ locations.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -25,5 +25,4 @@
       "purpose": "maskable"
     }
   ]
-} 
-
+}
