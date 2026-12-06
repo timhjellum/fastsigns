@@ -767,6 +767,51 @@
     cursor: not-allowed;
   }
 
+  /* ----- wireframes in the gallery (live HTML pages in iframes) ----- */
+  /* thumbnail: the iframe ignores clicks so the card's button gets them */
+  .gal-thumb iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    pointer-events: none;
+    background: #f3f4f6; /* the wireframes' paper colour, so nothing flashes while they load */
+  }
+
+  .gal-item[data-frame] .gal-thumb {
+    background: #f3f4f6;
+  }
+
+  /* lightbox: wider and taller for a wireframe, which scrolls inside its frame */
+  .gal-lightbox-dialog.is-frame {
+    max-width: min(80rem, 92vw);
+  }
+
+  .gal-lightbox-dialog.is-frame .gal-lightbox-frame {
+    aspect-ratio: auto;
+    height: 74vh;
+    padding: 0.85rem;
+    background: var(--bg);
+  }
+
+  .gal-lightbox-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 2px;
+    background: #f3f4f6;
+  }
+
+  .gal-lightbox-frame iframe[hidden] {
+    display: none;
+  }
+
+  .gal-lightbox-meta .gal-cap-desc {
+    margin-top: 2px;
+  }
+
   @media (max-width: 640px) {
     .gal-lightbox-dialog {
       max-width: 94vw;

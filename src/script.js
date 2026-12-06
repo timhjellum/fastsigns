@@ -4,6 +4,11 @@ import './style.css';
 import "./scripts/fastsigns-globe.js";
 import "./scripts/fastsigns-skills.js";
 import "./scripts/fastsigns.js";
+// gallery wireframes (copied to dist; see the ?wireframe rule in webpack.config.js)
+import '../fastsigns-wireframe--products.html?wireframe';
+import '../fastsigns-wireframe--quote-flow.html?wireframe';
+import '../fastsigns-wireframe--learning-center.html?wireframe';
+import '../fastsigns-wireframe--franchise.html?wireframe';
 // images
 import './images/001.webp';
 import './images/002.webp';
@@ -32,3 +37,4 @@ import '../favicon.ico';
 import '../manifest.webmanifest';
 import '../robots.txt';
 import '../sitemap.xml';
+import '../fastsigns-skills.json'; // emitted to dist/ so skills.js can fetch it

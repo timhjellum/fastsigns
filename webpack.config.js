@@ -36,6 +36,15 @@ const config = {
 	module: {
 		rules: [
 			{
+				// standalone wireframe pages for the gallery: copied to dist as-is
+				// (imported with ?wireframe in src/script.js)
+				resourceQuery: /wireframe/,
+				type: 'asset/resource',
+				generator: {
+					filename: '[name][ext]',
+				},
+			},
+			{
 				test: /\.(js|jsx)$/i,
 				loader: 'babel-loader',
 			},

@@ -19,8 +19,8 @@
 <meta property="og:site_name" content="">
 <meta property="og:title" content="">
 <meta property="og:description" content="">
-<meta property="og:url" content="https://https://fastsigns.netlify.app/">
-<meta property="og:image" content="https://https://fastsigns.netlify.app/images/og-image.jpg">
+<meta property="og:url" content="https://fastsigns.netlify.app/">
+<meta property="og:image" content="https://fastsigns.netlify.app/images/og-image.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 
@@ -221,62 +221,56 @@
         <div class="steps"></div>
       </div>
 
-      <!--
       <hr class="rule" />
       <div class="gal-section">
-        <span class="kicker">Selected Screens</span>
-        <h2 class="display">The application</h2>
-        <p class="gal-sub">Click a screen to enlarge.</p>
+        <span class="kicker">Sitemap Wireframes</span>
+        <h2 class="display">The information architecture</h2>
+        <p class="gal-sub">Click a wireframe to enlarge.</p>
+        <!-- Wireframes: data-frame is the sheet shown in the lightbox; the thumbnail is the
+             same file with ?thumb (board only, no title block). Files are copied to the build
+             by the ?wireframe imports in src/script.js. -->
         <div class="gal-grid" id="galGrid">
-          <button type="button" class="gal-item" data-index="0">
+          <button type="button" class="gal-item" data-index="0" data-frame="fastsigns-wireframe--products.html">
             <span class="gal-thumb">
-              <span class="gal-placeholder-mark">Preview 01</span>
+              <iframe src="fastsigns-wireframe--products.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
             </span>
             <span class="gal-cap">
-              <span class="gal-cap-title">Service Directory</span>
-              <span class="gal-cap-desc">
-                Every sign type and service grouped around real customer needs.
-              </span>
+              <span class="gal-cap-title">Products by Sign Type</span>
+              <span class="gal-cap-desc">The Products section's By Signs view, with shared accessory pages linked across every product family.</span>
             </span>
           </button>
 
-          <button type="button" class="gal-item" data-index="1">
+          <button type="button" class="gal-item" data-index="1" data-frame="fastsigns-wireframe--quote-flow.html">
             <span class="gal-thumb">
-              <span class="gal-placeholder-mark">Preview 02</span>
+              <iframe src="fastsigns-wireframe--quote-flow.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
             </span>
             <span class="gal-cap">
-              <span class="gal-cap-title">Product Detail</span>
-              <span class="gal-cap-desc">
-                Individual sign product page with compliance and install info.
-              </span>
+              <span class="gal-cap-title">Request a Quote Flow</span>
+              <span class="gal-cap-desc">One entry point for quotes and file uploads, branching for members, new members and guests.</span>
             </span>
           </button>
 
-          <button type="button" class="gal-item" data-index="2">
+          <button type="button" class="gal-item" data-index="2" data-frame="fastsigns-wireframe--learning-center.html">
             <span class="gal-thumb">
-              <span class="gal-placeholder-mark">Preview 03</span>
+              <iframe src="fastsigns-wireframe--learning-center.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
             </span>
             <span class="gal-cap">
-              <span class="gal-cap-title">Location Finder</span>
-              <span class="gal-cap-desc">
-                Franchise locator built into the new site taxonomy.
-              </span>
+              <span class="gal-cap-title">Learning Center</span>
+              <span class="gal-cap-desc">Sign information, design tips and event planning, plus the blog, white papers and help pages.</span>
             </span>
           </button>
 
-          <button type="button" class="gal-item" data-index="3">
+          <button type="button" class="gal-item" data-index="3" data-frame="fastsigns-wireframe--franchise.html">
             <span class="gal-thumb">
-              <span class="gal-placeholder-mark">Preview 04</span>
+              <iframe src="fastsigns-wireframe--franchise.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
             </span>
             <span class="gal-cap">
-              <span class="gal-cap-title">Quote Request Flow</span>
-              <span class="gal-cap-desc">
-                Guided request-a-quote workflow for a chosen service.
-              </span>
+              <span class="gal-cap-title">Franchise Opportunities</span>
+              <span class="gal-cap-desc">The industry, the company, the FASTSIGNS® advantage and the path to becoming a franchisee.</span>
             </span>
           </button>
         </div>
-    </div>
+      </div>
 
       <div class="gal-lightbox"
         id="galLightbox"
@@ -298,7 +292,7 @@
             type="button"
             class="gal-lightbox-nav gal-lightbox-prev"
             id="galLightboxPrev"
-            aria-label="Previous screen"
+            aria-label="Previous wireframe"
           >
             &larr;
           </button>
@@ -306,12 +300,13 @@
             type="button"
             class="gal-lightbox-nav gal-lightbox-next"
             id="galLightboxNext"
-            aria-label="Next screen"
+            aria-label="Next wireframe"
           >
             &rarr;
           </button>
           <div class="gal-lightbox-frame">
             <img id="galLightboxImg" src="" alt="" />
+            <iframe id="galLightboxWireframe" title="" hidden></iframe>
             <span class="gal-lightbox-placeholder" id="galLightboxPlaceholder">
               Screen preview coming soon
             </span>
@@ -319,14 +314,13 @@
           <div class="gal-lightbox-meta">
             <div>
               <span class="gal-cap-title" id="galLightboxTitle"></span>
-              <br />
               <span class="gal-cap-desc" id="galLightboxDesc"></span>
             </div>
             <span class="gal-lightbox-counter" id="galLightboxCounter"></span>
           </div>
         </div>
       </div>
--->
+
       <hr class="rule" />
       
       <div class="skills">
