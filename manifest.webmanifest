@@ -1,12 +1,4 @@
 {
-  "name": "FastSigns Case Study Portfolio",
-  "short_name": "FastSigns",
-  "description": "One taxonomy built around customer needs: IA and UX for a full FastSigns site rebuild spanning signage, wraps, displays and services across 700+ locations.",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "background_color": "#DF212B",
-  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/images/icon-192.png",
@@ -14,15 +6,18 @@
       "sizes": "192x192"
     },
     {
-      "src": "/images/icon-512.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    },
-    {
       "src": "/images/icon-mask.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
     }
-  ]
+  ],
+  "name": "Education Development Center (EDC) Case Study Portfolio",
+  "short_name": "EDC",
+  "description": "Content inventory, classification system and migration strategy that brought Education Development Center's programs from many platforms into one application."
 }

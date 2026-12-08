@@ -1,7 +1,7 @@
-# Boston Market #
-[![Netlify Status](https://api.netlify.com/api/v1/badges/92226321-012b-4815-a415-72381615950e/deploy-status)](https://boston-market.netlify.app//deploys)
+# EDC #
+[![Netlify Status](https://api.netlify.com/api/v1/badges/92226321-012b-4815-a415-72381615950e/deploy-status)](https://app.netlify.com/projects/case-study/deploys)
 <br><br><br>
-![Boston Market](images/og-image.jpg)
+![edc](images/og-image.jpg)
 <br><br><br>
 <figure>
 <img src="/src/images/apple-touch-icon.png" alt="" />

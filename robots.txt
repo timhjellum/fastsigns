@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fastsigns.netlify.app/sitemap.xml
+Sitemap: https://education-development-center.netlify.app/sitemap.xml
